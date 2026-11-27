@@ -1,0 +1,17 @@
+:root{--bg:#58483B;--nude:#E8E0D8;--white:#fff;box-sizing:border-box;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--white);font-family:"Poppins","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.card{container-type:inline-size;position:relative;width:min(100%,480px);width:min(100%,clamp(420px,calc(100dvh * .5625),600px));margin:0 auto;padding-bottom:53.5cqw;overflow:hidden}
+.wm{position:absolute;inset:0 0 auto 0;aspect-ratio:820/1457;background:url(assets/watermark.png) top center/100% auto no-repeat;pointer-events:none}
+.in{position:relative;padding-top:52.5cqw}
+.logo{display:block;width:80cqw;height:auto;margin:0 auto}
+.btns{margin:7.5cqw auto 0;width:84.8cqw;display:flex;flex-direction:column;gap:3.1cqw}
+.btn{position:relative;display:flex;align-items:center;justify-content:center;height:12.1cqw;min-height:46px;border:.45cqw solid var(--white);border-width:max(.45cqw,2px);border-radius:99cqw;color:var(--white);text-decoration:none;font-weight:300;font-size:2.9cqw;font-size:max(2.9cqw,12px);letter-spacing:.3em;text-indent:.3em;text-transform:uppercase;white-space:nowrap;-webkit-tap-highlight-color:transparent;transition:background .2s,color .2s}
+.btn img{position:absolute;left:3.4cqw;left:max(3.4cqw,12px);top:50%;width:7.2cqw;width:max(7.2cqw,26px);height:auto;transform:translateY(-50%);transition:filter .2s}
+#instagram img{left:2.9cqw;left:max(2.9cqw,11px);width:7.8cqw;width:max(7.8cqw,28px)}
+.btn:active{background:var(--white);color:var(--bg)}
+.btn:active img{filter:brightness(0) invert(.3) sepia(.4)}
+@media (hover:hover){.btn:hover{background:var(--white);color:var(--bg)}.btn:hover img{filter:brightness(0) invert(.3) sepia(.4)}}
+.btn:focus-visible{outline:.6cqw solid var(--nude);outline-offset:.6cqw}
+@media (prefers-reduced-motion:reduce){.btn,.btn img{transition:none}}
